@@ -1,0 +1,10 @@
+// One resource script: six separate WAV tracks, distinct IDs.
+#include "scenes/shahbag/shahbag_sound_resources.h"
+#include "scenes/gulshan/gulshan_sound_resources.h"
+#include "scenes/hatirjheel/hatirjheel_sound_resources.h"
+SHAHBAG_TRAFFIC_TRACK WAVE "audio/shahbag/traffic.wav"
+SHAHBAG_RAIN_TRACK WAVE "audio/shahbag/traffic_rain.wav"
+GULSHAN_TRAFFIC_TRACK WAVE "audio/gulshan/gulshan_traffic.wav"
+GULSHAN_RAIN_TRACK WAVE "audio/gulshan/gulshan_traffic_and_rain.wav"
+HATIRJHEEL_TRAFFIC_TRACK WAVE "audio/hatirjheel/traffic.wav"
+HATIRJHEEL_RAIN_TRACK WAVE "audio/hatirjheel/traffic_and_rain.wav"

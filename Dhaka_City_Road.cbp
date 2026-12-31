@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CodeBlocks_project_file>
+    <FileVersion major="1" minor="6" />
+    <Project>
+        <Option title="Dhaka City Road - Intro and 5 Scenes" />
+        <Option compiler="gcc" />
+        <Option pch_mode="2" />
+        <Build>
+            <Target title="Debug">
+                <Option output="bin/Debug/Dhaka_City_Road" prefix_auto="1" extension_auto="1" />
+                <Option working_dir="." />
+                <Option object_output="obj/Debug/" />
+                <Option type="1" />
+                <Option compiler="gcc" />
+                <Compiler>
+                    <Add option="-g" />
+                </Compiler>
+            </Target>
+            <Target title="Release">
+                <Option output="bin/Release/Dhaka_City_Road" prefix_auto="1" extension_auto="1" />
+                <Option working_dir="." />
+                <Option object_output="obj/Release/" />
+                <Option type="1" />
+                <Option compiler="gcc" />
+                <Compiler>
+                    <Add option="-O2" />
+                </Compiler>
+            </Target>
+        </Build>
+        <Compiler>
+            <Add option="-std=c++11" />
+            <Add option="-DFREEGLUT_STATIC" />
+            <Add option="-DNOMINMAX" />
+            <Add option="-Wall" />
+            <Add directory="third_party/freeglut/include" />
+        </Compiler>
+        <Linker>
+            <Add option="-static-libgcc" />
+            <Add option="-static-libstdc++" />
+            <Add library="third_party/freeglut/lib/libfreeglut.a" />
+            <Add library="opengl32" />
+            <Add library="glu32" />
+            <Add library="winmm" />
+            <Add library="gdi32" />
+            <Add library="user32" />
+            <Add library="advapi32" />
+            <Add library="shell32" />
+        </Linker>
+        <Unit filename="main.cpp" />
+        <Unit filename="scenes/ahsanmanzil/ahsanmanzil.cpp" />
+        <Unit filename="scenes/ahsanmanzil/ahsanmanzil.h" />
+        <Unit filename="scenes/airport/airport.cpp" />
+        <Unit filename="scenes/airport/airport.h" />
+        <Unit filename="scenes/airport/airport_sound.cpp" />
+        <Unit filename="scenes/airport/airport_sound.h" />
+        <Unit filename="scenes/gulshan/gulshan.cpp" />
+        <Unit filename="scenes/gulshan/gulshan.h" />
+        <Unit filename="scenes/gulshan/gulshan_scene.cpp" />
+        <Unit filename="scenes/gulshan/gulshan_scene.h" />
+        <Unit filename="scenes/gulshan/gulshan_sound.cpp" />
+        <Unit filename="scenes/gulshan/gulshan_sound.h" />
+        <Unit filename="scenes/gulshan/gulshan_sound_resources.h" />
+        <Unit filename="scenes/hatirjheel/hatirjheel.cpp" />
+        <Unit filename="scenes/hatirjheel/hatirjheel.h" />
+        <Unit filename="scenes/hatirjheel/hatirjheel_scene.cpp" />
+        <Unit filename="scenes/hatirjheel/hatirjheel_scene.h" />
+        <Unit filename="scenes/hatirjheel/hatirjheel_sound.cpp" />
+        <Unit filename="scenes/hatirjheel/hatirjheel_sound.h" />
+        <Unit filename="scenes/hatirjheel/hatirjheel_sound_resources.h" />
+        <Unit filename="scenes/shahbag/Shahbag_Mor.cpp" />
+        <Unit filename="scenes/shahbag/Shahbag_Mor.h" />
+        <Unit filename="scenes/shahbag/Shahbag_Mor_sound.cpp" />
+        <Unit filename="scenes/shahbag/Shahbag_Mor_sound.h" />
+        <Unit filename="scenes/shahbag/shahbag_sound_resources.h" />
+        <Unit filename="SceneAudio.rc">
+            <Option compilerVar="WINDRES" />
+        </Unit>
+        <Unit filename="README.md">
+            <Option compile="0" link="0" />
+        </Unit>
+        <Extensions />
+    </Project>
+</CodeBlocks_project_file>

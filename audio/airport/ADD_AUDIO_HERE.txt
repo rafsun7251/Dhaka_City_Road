@@ -1,0 +1,3 @@
+Airport Road: replace the three supplied recordings in this folder if desired.
+traffic.wav, airplane.wav, rain.wav
+Use ordinary 16-bit PCM mono or stereo WAV files. Reload by restarting the project.

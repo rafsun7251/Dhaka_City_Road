@@ -1,0 +1,158 @@
+# depslib dependency file v1.0
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\main.cpp
+	<GL/freeglut.h>
+	<cstdlib>
+	"scenes/shahbag/Shahbag_Mor.h"
+	"scenes/ahsanmanzil/ahsanmanzil.h"
+	"scenes/airport/airport.h"
+	"scenes/gulshan/gulshan_scene.h"
+	"scenes/hatirjheel/hatirjheel_scene.h"
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\third_party\freeglut\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1798696727 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\third_party\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\third_party\freeglut\include\gl\freeglut_ext.h
+	<stdarg.h>
+	"freeglut_ucall.h"
+
+1798696727 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\third_party\freeglut\include\gl\freeglut_ucall.h
+	<stdarg.h>
+	<stdlib.h>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\shahbag\shahbag_mor.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\ahsanmanzil\ahsanmanzil.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\airport\airport.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan_scene.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel_scene.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\sceneaudio.rc
+	"scenes/shahbag/shahbag_sound_resources.h"
+	"scenes/gulshan/gulshan_sound_resources.h"
+	"scenes/hatirjheel/hatirjheel_sound_resources.h"
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\shahbag\shahbag_sound_resources.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan_sound_resources.h
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel_sound_resources.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\ahsanmanzil\ahsanmanzil.cpp
+	<GL/glut.h>
+	<cstdlib>
+	"ahsanmanzil.h"
+
+1798696727 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\third_party\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\airport\airport.cpp
+	<windows.h>
+	"airport.h"
+	"airport_sound.h"
+	<GL/glut.h>
+	<math.h>
+	<cstdlib>
+	<cstdio>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\airport\airport_sound.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\airport\airport_sound.cpp
+	<windows.h>
+	<mmsystem.h>
+	<vector>
+	<fstream>
+	<iterator>
+	<cstring>
+	<cstdio>
+	<cstdlib>
+	<cmath>
+	<string>
+	"airport_sound.h"
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan.cpp
+	"gulshan.h"
+	<GL/glut.h>
+	<algorithm>
+	<array>
+	<cmath>
+	<initializer_list>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan_scene.cpp
+	"gulshan.h"
+	"gulshan_sound.h"
+	<GL/glut.h>
+	<algorithm>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<cstring>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan_sound.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\gulshan\gulshan_sound.cpp
+	"gulshan_sound.h"
+	"gulshan_sound_resources.h"
+	<windows.h>
+	<mmsystem.h>
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel.cpp
+	"hatirjheel.h"
+	<GL/glut.h>
+	<algorithm>
+	<array>
+	<cmath>
+	<initializer_list>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel_scene.cpp
+	"hatirjheel.h"
+	"hatirjheel_sound.h"
+	<GL/glut.h>
+	<algorithm>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<cstring>
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel_sound.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\hatirjheel\hatirjheel_sound.cpp
+	"hatirjheel_sound.h"
+	"hatirjheel_sound_resources.h"
+	<windows.h>
+	<mmsystem.h>
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\shahbag\shahbag_mor.cpp
+	<windows.h>
+	<GL/glut.h>
+	<math.h>
+	<stdlib.h>
+	"Shahbag_Mor.h"
+	"Shahbag_Mor_sound.h"
+
+1798696726 c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\shahbag\shahbag_mor_sound.h
+
+1798696726 source:c:\users\user\onedrive - american international university-bangladesh\aiub academic\fall 26-27\computer graphics\group members\dhaka_city_road_with_intro\dhaka_city_road\scenes\shahbag\shahbag_mor_sound.cpp
+	<windows.h>
+	<mmsystem.h>
+	"Shahbag_Mor_sound.h"
+	"shahbag_sound_resources.h"
+
